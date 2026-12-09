@@ -335,7 +335,7 @@ if (document.readyState === 'loading') {
 }
 
 /* =========================================
-   WHATSAPP OFICIAL — ECJ
+   WHATSAPP OFICIAL — CJ
 ========================================= */
 
 function getWhatsAppLink() {
