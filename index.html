@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport"
+          content="width=device-width,initial-scale=1">
+
+    <meta name="theme-color" content="#112033">
+
+    <meta name="description"
+          content="Corredores do Janga — comunidade de corrida">
+
+    <title>Corredores do Janga | Portal Oficial</title>
+
+    <!-- FAVICON OFICIAL ECJ -->
+
+    <link rel="icon"
+          type="image/png"
+          href="assets/favicon.png">
+
+    <link rel="shortcut icon"
+          href="assets/favicon.ico">
+
+    <link rel="apple-touch-icon"
+          href="assets/favicon.png">
+
+    <!-- FOLHAS DE ESTILO -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/kenia.css">
+
+    <!-- CONFIGURAÇÃO PWA -->
+
+    <link rel="manifest" href="manifest.webmanifest">
+
+</head>
+
+<body>
+
+<header><a class="brand" href="#inicio"><img src="assets/logo.jpg" alt="ECJ"><span>CORREDORES<br>DO JANGA</span></a><button id="menu" aria-expanded="false" aria-label="Abrir menu">☰</button><nav id="nav"><a href="#agenda">Agenda</a><a href="#especiais">Treinos</a><a href="#desafios">Desafios</a><a href="#atletas">Liderança</a><a href="#depoimentos">Depoimentos</a><a href="#parceiros">Parceiros</a><a href="#contato">Contato</a></nav><button id="theme" aria-label="Alternar tema">◐</button></header><main id="inicio"><section class="hero" aria-label="Liderança"><div id="slides"></div><button class="prev" aria-label="Anterior">‹</button><button class="next" aria-label="Próximo">›</button><div id="dots"></div></section><div class="notice">Portal Principal</div><section class="intro"><small>COMUNIDADE • ESPORTE • SUPERAÇÃO</small><h2>Mais que corrida.<br>Uma família em movimento.</h2><p>Da primeira corrida à maratona, cada passo importa.</p></section><section id="agenda"><small>VAMOS CORRER</small><h2>Agenda de treinos</h2><div id="training" class="cards"></div></section><section id="especiais"><small>EXPERIÊNCIAS</small><h2>Treinos especiais</h2><div id="special" class="cards"></div></section><section id="desafios"><small>SUPERE SEUS LIMITES</small><h2>Desafios</h2><div id="challenges" class="cards"></div></section><section id="atletas"><small>GENTE QUE INSPIRA</small><h2>Liderança</h2><div id="filters" class="filters"><button data-cat="Todos" aria-pressed="true">Todos</button><button data-cat="21 km" aria-pressed="false">21 km</button><button data-cat="42 km" aria-pressed="false">42 km</button></div><div id="athletes" class="cards"></div></section><section id="depoimentos"><small>NOSSA COMUNIDADE</small><h2>Depoimentos</h2><div id="quotes" class="cards"></div></section><section id="galeria"><h2>Galeria</h2><div class="cards" id="gallery"></div></section><section id="pace"><h2>Calculadora de pace</h2><form id="calc"><label>Distância (km)<input id="km" type="number" min="0.01" step="0.01" required value="5"></label><label>Tempo (minutos)<input id="minutes" type="number" min="0.01" step="0.01" required value="30"></label><button>Calcular</button></form><output id="result" aria-live="polite"></output><!-- GUIA DE TREINOS ECJ -->
+
+<div class="training-guide">
+
+    <small>APRENDA COM A ECJ</small>
+
+    <h3>Guia de treinos</h3>
+
+    <p class="guide-description">
+        Conheça os diferentes tipos de treino
+        e seus benefícios para a corrida.
+    </p>
+
+    <details name="guia-treinos">
+        <summary>Regenerativo</summary>
+        <p>
+            Corrida leve realizada para favorecer a
+            recuperação após treinos intensos.
+            Mantenha um ritmo confortável, que permita
+            conversar normalmente.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Rodagem</summary>
+        <p>
+            Corrida contínua em ritmo confortável,
+            voltada ao desenvolvimento da resistência
+            aeróbica.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Intervalado</summary>
+        <p>
+            Alternância entre períodos de corrida
+            mais intensa e períodos de recuperação.
+            Ajuda a desenvolver o condicionamento
+            cardiovascular.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Tiros</summary>
+        <p>
+            Repetições curtas em ritmo rápido,
+            intercaladas com períodos de recuperação.
+            Trabalham a velocidade e a economia
+            de corrida.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Fartlek</summary>
+        <p>
+            Treino com variações de ritmo ao longo
+            do percurso, alternando momentos leves
+            e intensos de maneira flexível.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Longão</summary>
+        <p>
+            Corrida de maior duração, geralmente em
+            ritmo confortável, para desenvolver
+            resistência física e mental.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Tempo Run</summary>
+        <p>
+            Corrida em ritmo sustentado, forte e
+            controlado, para desenvolver a capacidade
+            de manter velocidades mais elevadas.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Progressivo</summary>
+        <p>
+            Treino que começa em ritmo leve e aumenta
+            gradualmente a intensidade ao longo
+            do percurso.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Treino de subida</summary>
+        <p>
+            Corrida em terrenos inclinados para
+            desenvolver força muscular e melhorar
+            a capacidade de enfrentar subidas.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Educativos de corrida</summary>
+        <p>
+            Exercícios que trabalham a postura,
+            coordenação, equilíbrio e técnica
+            dos movimentos da corrida.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Fortalecimento muscular</summary>
+        <p>
+            Exercícios de força que ajudam a melhorar
+            a estabilidade e a capacidade muscular,
+            contribuindo para o desempenho.
+        </p>
+    </details>
+
+    <details name="guia-treinos">
+        <summary>Caminhada e corrida</summary>
+        <p>
+            Alternância entre caminhada e corrida leve,
+            especialmente indicada para a adaptação
+            gradual dos iniciantes.
+        </p>
+    </details>
+
+    <p class="guide-warning">
+        Respeite seu condicionamento, evolua
+        gradualmente e procure orientação profissional
+        para um treinamento individualizado.
+    </p>
+
+</div></section><section id="contato"><h2>Faça parte da equipe</h2><p id="contactText"></p><!-- INSTAGRAM OFICIAL -->
+
+<a class="social-contact instagram-contact"
+   href="https://www.instagram.com/corredores_do_janga/"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="social-icon">
+        <svg width="28" height="28"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2">
+
+            <rect x="2" y="2"
+                  width="20" height="20" rx="5"/>
+
+            <circle cx="12" cy="12" r="4"/>
+
+            <circle cx="18" cy="6" r="1"
+                    fill="currentColor"/>
+
+        </svg>
+    </span>
+
+    <span class="social-info">
+        <strong>Instagram</strong>
+        <small>@corredores_do_janga</small>
+    </span>
+
+    <span class="social-arrow">↗</span>
+
+</a>
+
+<!-- CLUBE STRAVA -->
+
+<a class="social-contact strava-contact"
+   href="https://www.strava.com/clubs/1898735"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="social-icon">
+
+        <svg width="28" height="28"
+             viewBox="0 0 24 24"
+             fill="currentColor">
+
+            <path d="M10 0L3 12h4l3-5 3 5h4L10 0zm7 12l-3 5-3-5H7l7 12 7-12h-4z"/>
+
+        </svg>
+
+    </span>
+
+    <span class="social-info">
+        <strong>Clube no Strava</strong>
+        <small>Faça parte do nosso clube</small>
+    </span>
+
+    <span class="social-arrow">↗</span>
+
+    </a>
+<!-- WHATSAPP OFICIAL -->
+
+<a class="social-contact whatsapp-contact" data-whatsapp
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="social-icon">
+
+        <svg width="28" height="28"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2">
+
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8
+            8.5 8.5 0 0 1-7.6 4.7
+            8.38 8.38 0 0 1-3.8-.9L3 21
+            l1.9-5.7a8.38 8.38 0 0 1-.9-3.8
+            8.5 8.5 0 0 1 4.7-7.6
+            8.38 8.38 0 0 1 3.8-.9h.5
+            a8.48 8.48 0 0 1 8 8z"/>
+
+        </svg>
+
+    </span>
+
+    <span class="social-info">
+        <strong>WhatsApp</strong>
+        <small>Fale com nosso administrador</small>
+        <small>+55 81 9918-2398</small>
+    </span>
+
+    <span class="social-arrow">↗</span>
+
+</a>
+
+</section>
+    <!-- =====================================
+     PARCEIROS OFICIAIS
+====================================== -->
+
+<section id="parceiros" class="partners-section">
+
+    <div class="partners-container">
+
+        <div class="partners-heading">
+
+            <span class="partners-eyebrow">
+                JUNTOS VAMOS MAIS LONGE
+            </span>
+
+            <h2>Nossos parceiros</h2>
+
+            <p>
+                Empresas que acreditam no esporte
+                e fortalecem nossa comunidade.
+            </p>
+
+        </div>
+
+        <div id="partnersGrid"
+             class="partners-grid">
+        </div>
+
+        <div class="partners-cta">
+
+            <h3>Seja um parceiro do nosso bonde</h3>
+
+            <p>
+                Associe sua marca a uma comunidade
+                apaixonada por esporte, saúde e superação.
+            </p>
+
+            <a href="#contato"
+               class="partners-button">
+                Quero ser parceiro
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+</main><footer>Corredores do Janga • Uma família em movimento</footer><button id="chatToggle" aria-expanded="false" aria-controls="chat"><img src="assets/kenia.webp" alt=""> <span>Kênia IA</span></button>
+<aside id="chat" hidden aria-label="Kênia IA">
+<div class="chathead"><img src="assets/kenia.webp" alt=""><div><strong>Kênia IA</strong><span>Assistente oficial ECJ • local</span></div><button id="clearChat" type="button" aria-label="Limpar conversa" title="Limpar conversa">↺</button><button id="closeChat" type="button" aria-label="Fechar chat">×</button></div>
+<div id="messages" role="log" aria-live="polite"></div><div id="typing" role="status" hidden>Kênia está preparando a resposta…</div><div id="quick" aria-label="Perguntas rápidas"></div>
+<form id="chatForm"><input id="question" aria-label="Sua pergunta" placeholder="Digite sua pergunta" maxlength="500" required autocomplete="off"><button>Enviar</button></form><div class="kenia-note">Assistente local • orientações gerais • histórico neste dispositivo</div></aside>
+<script src="js/data.js" defer></script><script src="js/app.js" defer></script><script src="js/kenia-data.js" defer></script><script src="js/kenia.js" defer></script>
+<!-- MODAL DA GALERIA -->
+
+<dialog id="galleryModal" class="gallery-modal"
+        aria-label="Visualizador de fotografias">
+
+    <button type="button"
+            class="gallery-close"
+            id="galleryClose"
+            aria-label="Fechar galeria">
+        &times;
+    </button>
+
+    <button type="button"
+            class="gallery-prev"
+            id="galleryPrev"
+            aria-label="Foto anterior">
+        &#10094;
+    </button>
+
+    <div class="gallery-modal-content">
+
+        <img id="galleryModalImage"
+             alt="Fotografia da galeria">
+
+        <div class="gallery-modal-info">
+
+            <h3 id="galleryModalTitle"></h3>
+
+            <span id="galleryCounter"></span>
+
+        </div>
+
+    </div>
+
+    <button type="button"
+            class="gallery-next"
+            id="galleryNext"
+            aria-label="Próxima foto">
+        &#10095;
+    </button>
+
+</dialog>
+</body></html>

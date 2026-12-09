@@ -1,0 +1,1317 @@
+:root {
+    --orange: #f57813;
+    --navy: #112033;
+    --bg: #f5f6f8;
+    --fg: #112033;
+    --card: #fff;
+    --muted: #536477
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px
+}
+
+body {
+    margin: 0;
+    font: 16px/1.6 system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--fg)
+}
+
+body.dark {
+    --bg: #091421;
+    --fg: #f4f6fa;
+    --card: #17283b;
+    --muted: #b9c7d7
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #112033;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 12px 5%;
+    min-height: 76px
+}
+
+a {
+    color: inherit
+}
+
+header a {
+    text-decoration: none
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: .04em
+}
+
+.brand img {
+    width: 54px
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    margin-left: auto
+}
+
+nav a:hover {
+    color: var(--orange)
+}
+
+button {
+    cursor: pointer;
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 17px;
+    font: inherit;
+    font-weight: 700;
+    background: var(--orange);
+    color: #112033
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #1686e8;
+    outline-offset: 3px
+}
+
+#menu {
+    display: none
+}
+
+#theme {
+    background: transparent;
+    color: white
+}
+
+.hero {
+    position: relative;
+    background: #112033;
+    color: white;
+    overflow: hidden
+}
+
+.slide {
+    min-height: clamp(420px, 65vw, 650px);
+    display: flex;
+    align-items: center;
+    padding: 8% 12%;
+    background-size: cover;
+    background-position: center;
+    position: relative
+}
+
+.slide:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #091421ed, #09142155)
+}
+
+.slide>div {
+    position: relative;
+    max-width: 740px
+}
+
+.slide h1 {
+    font-size: clamp(42px, 7vw, 94px);
+    line-height: .98;
+    letter-spacing: -.045em;
+    margin: 15px 0;
+    text-transform: uppercase
+}
+
+.slide p {
+    font-size: clamp(16px, 2vw, 23px)
+}
+
+.cta {
+    display: inline-block;
+    background: var(--orange);
+    color: #112033;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 800
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 48%;
+    background: #112033aa;
+    color: white;
+    font-size: 30px;
+    padding: 4px 14px
+}
+
+.prev {
+    left: 12px
+}
+
+.next {
+    right: 12px
+}
+
+#dots {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 9px
+}
+
+#dots button {
+    padding: 0;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: white
+}
+
+#dots button[aria-current=true] {
+    background: var(--orange)
+}
+
+.notice {
+    text-align: center;
+    padding: 8px;
+    background: #ffe4c7;
+    color: #512900;
+    font-size: 13px
+}
+
+main>section:not(.hero) {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 24px
+}
+
+.intro {
+    text-align: center
+}
+
+small {
+    font-weight: 900;
+    letter-spacing: .15em;
+    color: #c45b08
+}
+
+body.dark small {
+    color: #ff9b4c
+}
+
+h2 {
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.1;
+    margin: 8px 0 25px;
+    letter-spacing: -.035em
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+    gap: 20px
+}
+
+.card {
+    background: var(--card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px #0001
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block
+}
+
+.card .content {
+    padding: 22px
+}
+
+.card h3 {
+    margin: 4px 0;
+    font-size: 23px
+}
+
+.card p {
+    color: var(--muted)
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px
+}
+
+.filters button {
+    background: var(--card);
+    color: var(--fg)
+}
+
+.filters button[aria-pressed=true] {
+    background: var(--orange);
+    color: #112033
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: end
+}
+
+label {
+    display: grid;
+    gap: 5px
+}
+
+input {
+    font: inherit;
+    padding: 10px;
+    border: 1px solid #8290a0;
+    border-radius: 8px;
+    min-width: 0
+}
+
+output {
+    display: block;
+    margin-top: 16px;
+    font-weight: 800
+}
+
+footer {
+    background: #112033;
+    color: white;
+    text-align: center;
+    padding: 30px 20px 90px
+}
+
+#chatToggle {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    z-index: 20;
+    box-shadow: 0 4px 20px #0004
+}
+
+#chat {
+    position: fixed;
+    bottom: 80px;
+    right: 18px;
+    width: min(380px, calc(100% - 36px));
+    background: var(--card);
+    z-index: 20;
+    border-radius: 16px;
+    box-shadow: 0 8px 40px #0005;
+    overflow: hidden
+}
+
+.chathead {
+    background: #112033;
+    color: white;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+#messages {
+    height: 180px;
+    overflow: auto;
+    padding: 12px
+}
+
+.bubble {
+    background: var(--bg);
+    padding: 8px;
+    border-radius: 8px;
+    margin: 6px 0
+}
+
+.user {
+    background: #f57813;
+    color: #112033
+}
+
+#quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 8px
+}
+
+#quick button {
+    font-size: 12px;
+    padding: 6px
+}
+
+#chatForm {
+    padding: 10px;
+    flex-wrap: nowrap
+}
+
+#chatForm input {
+    flex: 1;
+    width: 0
+}
+
+@media(max-width:850px) {
+    #menu {
+        display: block;
+        margin-left: auto
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #112033;
+        padding: 20px;
+        flex-direction: column
+    }
+
+    nav.open {
+        display: flex
+    }
+
+    header {
+        gap: 8px
+    }
+
+    .slide {
+        padding: 55px 55px 80px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+}
+
+/* =========================================
+   GALERIA DE FOTOS — CORREDORES DO JANGA
+========================================= */
+
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+#gallery .card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    aspect-ratio: 4 / 5;
+    background: #112033;
+    cursor: pointer;
+}
+
+#gallery .card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.4s ease;
+}
+
+#gallery .card:hover img {
+    transform: scale(1.05);
+}
+
+#gallery .card .content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 14px 14px;
+    background: linear-gradient(transparent,
+            rgba(0, 0, 0, 0.85));
+}
+
+#gallery .card h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin: 0;
+}
+
+#gallery .card small:empty,
+#gallery .card p:empty {
+    display: none;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    #gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* SMARTPHONE */
+
+@media (max-width: 600px) {
+    #gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    #gallery .card h3 {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   ATLETAS EM DESTAQUE — LIDERANÇA
+========================================= */
+
+#athletes {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+#athletes .card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    transition: transform 0.3s ease;
+}
+
+#athletes .card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    object-position: center;
+    background: #112033;
+}
+
+#athletes .card:hover {
+    transform: translateY(-5px);
+}
+
+#athletes .card h3 {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+#athletes .card a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 12px;
+    background: #F57813;
+    color: #112033;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+#athletes .card a:hover {
+    background: #ff9b45;
+    color: #112033;
+    text-decoration: none;
+    transform: translateY(-2px);
+
+}
+
+#athletes .card a:hover {
+    text-decoration: underline;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    #athletes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* SMARTPHONE */
+
+@media (max-width: 600px) {
+    #athletes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #athletes .card h3 {
+        font-size: 16px;
+    }
+}
+
+/* =========================================
+   LIGHTBOX — GALERIA ECJ
+========================================= */
+
+#gallery .card {
+    cursor: pointer;
+}
+
+#gallery .card:focus-visible {
+    outline: 3px solid #F57813;
+    outline-offset: 4px;
+}
+
+.gallery-modal {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.gallery-modal[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-modal::backdrop {
+    background: rgba(5, 12, 22, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.gallery-modal-content {
+    width: 82%;
+    max-width: 1100px;
+    text-align: center;
+    animation: galleryZoom 0.25s ease;
+}
+
+.gallery-modal-content img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 78vh;
+    max-height: 78dvh;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.gallery-modal-info {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.gallery-modal-info h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin: 0 0 6px;
+}
+
+#galleryCounter {
+    color: #F57813;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.gallery-close,
+.gallery-prev,
+.gallery-next {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #F57813;
+    color: #112033;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.gallery-close:hover,
+.gallery-prev:hover,
+.gallery-next:hover {
+    background: #ff9b45;
+}
+
+.gallery-close {
+    top: 20px;
+    right: 20px;
+    font-size: 32px;
+}
+
+.gallery-prev {
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.gallery-next {
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+body.gallery-open {
+    overflow: hidden;
+}
+
+@keyframes galleryZoom {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* SMARTPHONE */
+
+@media (max-width: 600px) {
+
+    .gallery-modal-content {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .gallery-modal-content img {
+        max-height: 72dvh;
+    }
+
+    .gallery-prev,
+    .gallery-next {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    .gallery-prev {
+        left: 8px;
+    }
+
+    .gallery-next {
+        right: 8px;
+    }
+
+    .gallery-close {
+        top: 15px;
+        right: 15px;
+    }
+
+    .gallery-modal-info h3 {
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-modal-content {
+        animation: none;
+    }
+}
+
+/* =========================================
+   PARCEIROS OFICIAIS — ECJ
+========================================= */
+
+.partners-section {
+    padding: 80px 20px;
+    scroll-margin-top: 90px;
+}
+
+.partners-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.partners-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.partners-eyebrow {
+    color: #F57813;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.partners-heading h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 12px 0;
+}
+
+.partners-heading p {
+    opacity: 0.8;
+    font-size: 15px;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.partner-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #172838;
+    color: #ffffff;
+    border: 1px solid rgba(245, 120, 19, 0.15);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.partner-card:hover {
+    transform: translateY(-6px);
+    border-color: #F57813;
+    box-shadow: 0 10px 30px rgba(245, 120, 19, 0.12);
+}
+
+.partner-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    background: #ffffff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.partner-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.partner-placeholder {
+    color: #112033;
+    font-size: 18px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.partner-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 18px 14px;
+    text-align: center;
+}
+
+.partner-content h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.partner-content p {
+    color: #CBD5E1;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 0 18px;
+}
+
+.partner-instagram,
+.partners-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: #F57813;
+    color: #112033;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.partner-instagram {
+    margin-top: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.partner-instagram:hover,
+.partners-button:hover {
+    background: #ff9b45;
+    color: #112033;
+    text-decoration: none;
+}
+
+.partners-cta {
+    margin-top: 40px;
+    padding: 30px 20px;
+    text-align: center;
+    border: 1px dashed #F57813;
+    border-radius: 16px;
+}
+
+.partners-cta h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+
+.partners-cta p {
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    .partners-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+/* SMARTPHONE */
+
+@media (max-width: 600px) {
+
+    .partners-section {
+        padding: 50px 16px;
+    }
+
+    .partners-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .partner-content {
+        padding: 12px;
+    }
+
+    .partner-content h3 {
+        font-size: 14px;
+    }
+
+    .partner-logo {
+        padding: 15px;
+    }
+
+    .partner-instagram {
+        font-size: 12px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .partner-card {
+        transition: none;
+    }
+
+    .partner-card:hover {
+        transform: none;
+    }
+
+}
+
+/* =========================================
+   REDES SOCIAIS — CONTATO ECJ
+========================================= */
+
+#contato .social-contact {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 520px;
+    padding: 18px;
+    margin: 12px 0;
+    box-sizing: border-box;
+    background: #172838;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+#contato .social-contact:hover {
+    transform: translateX(5px);
+    border-color: #F57813;
+    background: #20394E;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+
+.instagram-contact .social-icon {
+    background: rgba(225, 48, 108, 0.12);
+    color: #E1306C;
+}
+
+.strava-contact .social-icon {
+    background: rgba(252, 76, 2, 0.12);
+    color: #FC4C02;
+}
+
+.social-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+.social-info strong {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.social-info small {
+    color: #CBD5E1;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.social-arrow {
+    color: #F57813;
+    font-size: 22px;
+}
+
+@media (max-width: 600px) {
+
+    #contato .social-contact {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .social-info strong {
+        font-size: 14px;
+    }
+
+    .social-info small {
+        font-size: 12px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #contato .social-contact {
+        transition: none;
+    }
+
+    #contato .social-contact:hover {
+        transform: none;
+    }
+
+}
+
+.whatsapp-contact .social-icon {
+    background: rgba(37, 211, 102, 0.12);
+    color: #25D366;
+}
+
+/* =========================================
+   AGENDA OFICIAL DE TREINOS
+========================================= */
+/* =========================================
+   AGENDA OFICIAL DE TREINOS
+========================================= */
+
+#training {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 320px));
+    justify-content: center;
+    gap: 24px;
+}
+
+#training .card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(245, 120, 19, 0.25);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+#training .card:hover {
+    transform: translateY(-5px);
+}
+
+#training .card img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    background: #112033;
+}
+
+#training .card .content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px;
+}
+
+#training .card h3 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+#training .card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#training .card small {
+    color: #F57813;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+}
+
+#training .card a {
+    margin-top: auto;
+    padding: 10px;
+    text-align: center;
+    background: #F57813;
+    color: #112033;
+    font-size: 13px;
+    font-weight: 800;
+    border-radius: 8px;
+}
+
+/* SMARTPHONE */
+
+@media (max-width: 600px) {
+
+    #training {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #training .card img {
+        height: auto;
+        aspect-ratio: 4 / 5;
+    }
+
+    #training .card .content {
+        padding: 12px;
+    }
+
+    #training .card h3 {
+        font-size: 16px;
+    }
+
+    #training .card p {
+        font-size: 12px;
+    }
+
+    #training .card a {
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   GUIA DE TREINOS — ECJ
+========================================= */
+
+.training-guide {
+    max-width: 850px;
+    margin: 40px auto 0;
+}
+
+.training-guide h3 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.training-guide .guide-description {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.training-guide details {
+    background: var(--card);
+    border: 1px solid rgba(245, 120, 19, 0.20);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.training-guide details:hover,
+.training-guide details[open] {
+    border-color: #F57813;
+}
+
+.training-guide summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+    list-style: none;
+    color: var(--fg);
+}
+
+.training-guide summary::-webkit-details-marker {
+    display: none;
+}
+
+.training-guide summary::after {
+    content: '+';
+    color: #F57813;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.training-guide details[open] summary {
+    color: #F57813;
+}
+
+.training-guide details[open] summary::after {
+    content: '−';
+}
+
+.training-guide summary:focus-visible {
+    outline: 2px solid #F57813;
+    outline-offset: -4px;
+}
+
+.training-guide details p {
+    margin: 0;
+    padding: 16px 20px;
+    border-top: 1px solid rgba(245, 120, 19, 0.15);
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.training-guide .guide-warning {
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 24px;
+}
+
+@media (max-width: 600px) {
+
+    .training-guide {
+        margin-top: 30px;
+    }
+
+    .training-guide h3 {
+        font-size: 24px;
+    }
+
+    .training-guide summary {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    .training-guide details p {
+        padding: 14px;
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   CENTRALIZAÇÃO DOS CONTATOS
+========================================= */
+
+#contato {
+    text-align: center;
+}
+
+#contato .social-contact {
+    width: 100%;
+    max-width: 520px;
+    margin: 12px auto;
+    text-align: left;
+}
+
+#contato .social-info {
+    text-align: left;
+}
+
+#contato h2 {
+    text-align: center;
+}
+
+#contato .social-info small {
+    letter-spacing: normal;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+
+    #contato .social-contact {
+        max-width: 100%;
+    }
+
+}
