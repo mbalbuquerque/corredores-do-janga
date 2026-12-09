@@ -1,5 +1,5 @@
 window.ECJ = {
-    slides: [{ title: 'Nosso pace é a união.', text: 'Mais que corrida. Uma família em movimento.', image: 'assets/banner-01.jpg', link: '#agenda' }, { title: 'Cada passo conta.', text: 'Descubra nossos treinos e desafios.', image: 'assets/banner-02.jpeg', link: '#especiais' }, { title: 'Conquistas que inspiram.', text: 'Conheça os atletas da nossa comunidade.', image: 'assets/banner-03.jpg', link: '#atletas' }], training: [
+    slides: [{ title: 'Nosso pace é a união.', text: 'Mais que corrida. Uma família em movimento.', image: 'assets/banner-01.jpg', link: '#agenda' }, { title: 'Cada passo conta.', text: 'Descubra nossos treinos e desafios.', image: 'assets/banner-02.jpg', link: '#especiais' }, { title: 'Conquistas que inspiram.', text: 'Conheça os atletas da nossa comunidade.', image: 'assets/banner-03.jpg', link: '#atletas' }], training: [
         {
             title: 'Nosso Longão',
             tag: 'Todos os sábados • 05h00',
