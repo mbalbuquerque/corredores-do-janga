@@ -1478,3 +1478,20 @@ body.gallery-open {
     }
 
 }
+
+/* =========================================
+   SPOTIFY OFICIAL — ECJ
+========================================= */
+
+.spotify-contact .social-icon {
+    background: #1DB954;
+    color: #FFFFFF;
+}
+
+.spotify-contact:hover {
+    border-color: #1DB954;
+}
+
+.spotify-contact .social-arrow {
+    color: #1DB954;
+}

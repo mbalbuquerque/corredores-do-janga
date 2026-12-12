@@ -25,7 +25,11 @@ const contact = () => reply(
         {
             label: '🏃 Clube no Strava',
             url: d.strava
-        }
+        },
+        {
+            label: '🎵 Spotify oficial',
+            url: d.spotify
+},
     ]
 
 );

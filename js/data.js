@@ -28,6 +28,7 @@ window.ECJ = {
     whatsapp: '558199182398',
     instagram: 'https://www.instagram.com/corredores_do_janga/',
     strava: 'https://www.strava.com/clubs/1898735',
+    spotify: 'https://open.spotify.com/playlist/5kQgVgdTcJVpiS4FHvHF85',
 
     partners: [
         {
