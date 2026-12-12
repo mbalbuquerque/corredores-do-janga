@@ -1,5 +1,10 @@
 window.ECJ = {
-    slides: [{ title: 'Nosso pace é a união.', text: 'Mais que corrida. Uma família em movimento.', image: 'assets/banner-01.jpg', link: '#agenda' }, { title: 'Cada passo conta.', text: 'Descubra nossos treinos e desafios.', image: 'assets/banner-02.jpg', link: '#especiais' }, { title: 'Conquistas que inspiram.', text: 'Conheça os atletas da nossa comunidade.', image: 'assets/banner-03.jpeg', link: '#atletas' }], training: [
+    slides: [{ title: 'Nosso pace é a união.', text: 'Mais que corrida. Uma família em movimento.', image: 'assets/banner-01.jpg', link: '#agenda' }, { title: 'Cada passo conta.', text: 'Descubra nossos treinos e desafios.', image: 'assets/banner-02.jpg', link: '#especiais' }, { title: 'Conquistas que inspiram.', text: 'Conheça os atletas da nossa comunidade.', image: 'assets/banner-03.jpeg', link: '#atletas' }, {
+    title: 'Neildo, eternamente em nosso bonde.',
+    text: 'Seguiremos correndo, levando conosco a saudade, a amizade e as boas lembranças de cada quilômetro compartilhado. Para sempre em nossos corações. 🧡💙',
+    image: 'assets/banner-04.jpeg',
+    tribute: true
+},], training: [
         {
             title: 'Nosso Longão',
             tag: 'Todos os sábados • 05h00',
@@ -14,7 +19,12 @@ window.ECJ = {
             image: 'assets/treinos/5km.jpg',
             url: 'https://www.instagram.com/p/DfVwdOSMcDP/'
         }
-    ], special: [{ title: 'Treino temático', tag: 'Em planejamento', text: 'Percursos especiais e encontros coletivos.' }], challenges: [{ title: 'Corra por Você', tag: 'Desafio virtual', text: 'Conheça a plataforma do desafio.', url: 'https://corraporvocedesafiovirtual.netlify.app/' }], athletes: [{ title: 'Zilnei', tag: '42 km', text: 'Maratonista • Instagram', image: 'assets/6.jpeg', instagram: 'zilnei_alves' }, { title: 'Olga', tag: '21 km', text: 'Meia-maratonista • Instagram', image: 'assets/11.jpg', instagram: 'olgalucena' }, { title: 'Marcelo', tag: '21 km', text: 'Meia-Maratonista • Instagram', image: 'assets/10.jpg', instagram: 'marcelobalbuquerque' }],
+    ], special: [{
+    title: 'Último Corre do Ano 2026',
+    tag: '29/12/2026 • 20h00',
+    text: 'Vamos encerrar 2026 juntos, celebrando nossas conquistas, amizades e quilômetros compartilhados. Corra e se hidrate com o que quiser!',
+    image: 'assets/treinos/ultimocorre.jpeg'
+},], challenges: [{ title: 'Corra por Você', tag: 'Desafio virtual', text: 'Conheça a plataforma do desafio.', url: 'https://corraporvocedesafiovirtual.netlify.app/' }], athletes: [{ title: 'Zilnei', tag: '42 km', text: 'Maratonista • Instagram', image: 'assets/6.jpeg', instagram: 'zilnei_alves' }, { title: 'Olga', tag: '21 km', text: 'Meia-maratonista • Instagram', image: 'assets/11.jpg', instagram: 'olgalucena' }, { title: 'Marcelo', tag: '21 km', text: 'Meia-Maratonista • Instagram', image: 'assets/10.jpg', instagram: 'marcelobalbuquerque' }],
     whatsapp: '558199182398',
     instagram: 'https://www.instagram.com/corredores_do_janga/',
     strava: 'https://www.strava.com/clubs/1898735',
@@ -122,7 +132,33 @@ window.ECJ = {
             title: 'Telúrio',
             image: 'assets/15.png'
         },
+
+        {
+            title: 'Natália do Sofá',
+            image: 'assets/16.png'
+        },
+
+         {
+            title: 'Berlane',
+            image: 'assets/17.png'
+        },
     ],
 
-    quotes: [{ title: 'Espaço para depoimento', text: 'Relato real a inserir após autorização.', tag: 'Exemplo' }]
+    quotes: [
+    {
+        title: 'Germana',
+        image: 'assets/1.jpg',
+        text: 'Comecei a correr faz pouco tempo e já sou meia-maratonista e coleciono troféus. A corrida me trouxe saúde, disciplina e amizades que levarei para a vida toda. O bonde do Janga é uma família que me acolheu e me motivou a superar meus limites.'
+    },
+    {
+        title: 'Glauce',
+        image: 'assets/2.jpg',
+        text: 'Conheço o bonde do Janga há mais de 4 anos e posso dizer que a corrida mudou minha vida. A cada treino, a cada desafio, aprendi a me superar e a valorizar meu esforço e minha saúde.'
+    },
+    {
+        title: 'Simone',
+        image: 'assets/4.jpeg',
+        text: 'A corrida mudou tudo. Hoje sou mais saudável, disciplinada e feliz. Sou grata por cada quilômetro compartilhado com essa família incrível.'
+    }
+],
 };

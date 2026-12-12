@@ -375,3 +375,74 @@ if (document.readyState === 'loading') {
     initWhatsApp();
 
 }
+
+/* =========================================
+   CARROSSEL DE DEPOIMENTOS — ECJ
+========================================= */
+
+function initQuotesCarousel() {
+
+    const container = document.querySelector('#quotes');
+
+    if (!container) return;
+
+    const quoteCards = Array.from(
+        container.querySelectorAll('.card')
+    );
+
+    if (!quoteCards.length) return;
+
+    let currentQuote = 0;
+
+    function showQuote(index) {
+
+        quoteCards.forEach((card, i) => {
+
+            card.classList.toggle(
+                'active',
+                i === index
+            );
+
+        });
+
+    }
+
+    // Exibir o primeiro depoimento
+
+    showQuote(currentQuote);
+
+    if (quoteCards.length === 1) return;
+
+    // Alternar a cada 5 segundos
+
+    setInterval(() => {
+
+        if (
+            document.hidden ||
+            container.matches(':hover, :focus-within') ||
+            matchMedia('(prefers-reduced-motion: reduce)').matches
+        ) return;
+
+        currentQuote =
+            (currentQuote + 1) % quoteCards.length;
+
+        showQuote(currentQuote);
+
+    }, 5000);
+
+}
+
+/* INICIALIZAÇÃO */
+
+if (document.readyState === 'loading') {
+
+    document.addEventListener(
+        'DOMContentLoaded',
+        initQuotesCarousel
+    );
+
+} else {
+
+    initQuotesCarousel();
+
+}
