@@ -446,3 +446,70 @@ if (document.readyState === 'loading') {
     initQuotesCarousel();
 
 }
+
+/* =========================================
+   CALCULADORA DE HIDRATAÇÃO ECJ
+========================================= */
+
+function initHydrationCalculator() {
+
+    const form = document.getElementById(
+        'hydrationCalc'
+    );
+
+    const weightInput = document.getElementById(
+        'hydrationWeight'
+    );
+
+    const result = document.getElementById(
+        'hydrationResult'
+    );
+
+    if (!form || !weightInput || !result) return;
+
+    form.addEventListener('submit', function (event) {
+
+        event.preventDefault();
+
+        const weight = Number(weightInput.value);
+
+        if (
+            !Number.isFinite(weight) ||
+            weight <= 0 ||
+            weight > 300
+        ) {
+            result.textContent =
+                'Informe um peso válido.';
+            return;
+        }
+
+        const ml = Math.round(weight * 35);
+        const liters = ml / 1000;
+        const glasses = Math.round(ml / 250);
+
+        result.innerHTML = `
+            <span class="hydration-value">
+                ${liters.toLocaleString('pt-BR', {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2
+                })} L
+            </span>
+
+            <span class="hydration-detail">
+                Referência diária estimada
+            </span>
+
+            <span class="hydration-detail">
+                ${ml.toLocaleString('pt-BR')} ml por dia
+            </span>
+
+            <span class="hydration-detail">
+                Aproximadamente ${glasses} copos de 250 ml
+            </span>
+        `;
+
+    });
+
+}
+
+initHydrationCalculator();

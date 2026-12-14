@@ -1557,3 +1557,146 @@ body.gallery-open {
     }
 
 }
+
+/* =========================================
+   CALCULADORAS ECJ
+========================================= */
+
+.calculators-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 30px auto;
+    align-items: stretch;
+}
+
+.calculator-card {
+    background: var(--card, #ffffff);
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    border-radius: 18px;
+    padding: 24px;
+    min-width: 0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.calculator-card h3 {
+    font-size: 22px;
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+#pace .calculator-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.calculator-card label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.calculator-card input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.calculator-card button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+/* HIDRATAÇÃO */
+
+.hydration-card h3 {
+    color: #0284C7;
+}
+
+.hydration-card button {
+    background: #0284C7;
+    color: #FFFFFF;
+}
+
+.hydration-card button:hover {
+    background: #0369A1;
+}
+
+#hydrationResult {
+    display: block;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.hydration-value {
+    display: block;
+    font-size: 42px;
+    font-weight: 800;
+    color: #0284C7;
+}
+
+.hydration-detail {
+    display: block;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.hydration-note {
+    font-size: 12px;
+    line-height: 1.6;
+    opacity: 0.85;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .calculators-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .calculator-card {
+        padding: 20px;
+    }
+
+}
+
+#pace .calculator-card form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 16px;
+}
+
+#pace .calculator-card form label {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    text-align: left;
+    margin: 0;
+}
+
+#pace .calculator-card form input {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    height: 48px;
+    box-sizing: border-box;
+}
+
+#pace .calculator-card form button {
+    width: 100%;
+    min-height: 48px;
+}

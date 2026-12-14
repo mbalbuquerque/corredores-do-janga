@@ -41,7 +41,93 @@
 
 <body>
 
-<header><a class="brand" href="#inicio"><img src="assets/logo.jpg" alt="ECJ"><span>CORREDORES<br>DO JANGA</span></a><button id="menu" aria-expanded="false" aria-label="Abrir menu">☰</button><nav id="nav"><a href="#agenda">Agenda</a><a href="#especiais">Treinos</a><a href="#desafios">Desafios</a><a href="#atletas">Liderança</a><a href="#depoimentos">Depoimentos</a><a href="#parceiros">Parceiros</a><a href="#contato">Contato</a></nav><button id="theme" aria-label="Alternar tema">◐</button></header><main id="inicio"><section class="hero" aria-label="Liderança"><div id="slides"></div><button class="prev" aria-label="Anterior">‹</button><button class="next" aria-label="Próximo">›</button><div id="dots"></div></section><div class="notice">Portal Principal</div><section class="intro"><small>COMUNIDADE • ESPORTE • SUPERAÇÃO</small><h2>Mais que corrida.<br>Uma família em movimento.</h2><p>Da primeira corrida à maratona, cada passo importa.</p></section><section id="agenda"><small>VAMOS CORRER</small><h2>Agenda de treinos</h2><div id="training" class="cards"></div></section><section id="especiais"><small>EXPERIÊNCIAS</small><h2>Treinos especiais</h2><div id="special" class="cards"></div></section><section id="desafios"><small>SUPERE SEUS LIMITES</small><h2>Desafios</h2><div id="challenges" class="cards"></div></section><section id="atletas"><small>GENTE QUE INSPIRA</small><h2>Liderança</h2><div id="filters" class="filters"><button data-cat="Todos" aria-pressed="true">Todos</button><button data-cat="21 km" aria-pressed="false">21 km</button><button data-cat="42 km" aria-pressed="false">42 km</button></div><div id="athletes" class="cards"></div></section><section id="depoimentos"><small>NOSSA COMUNIDADE</small><h2>Depoimentos</h2><div id="quotes" class="cards"></div></section><section id="galeria"><h2>Galeria</h2><div class="cards" id="gallery"></div></section><section id="pace"><h2>Calculadora de pace</h2><form id="calc"><label>Distância (km)<input id="km" type="number" min="0.01" step="0.01" required value="5"></label><label>Tempo (minutos)<input id="minutes" type="number" min="0.01" step="0.01" required value="30"></label><button>Calcular</button></form><output id="result" aria-live="polite"></output><!-- GUIA DE TREINOS ECJ -->
+<header><a class="brand" href="#inicio"><img src="assets/logo.jpg" alt="ECJ"><span>CORREDORES<br>DO JANGA</span></a><button id="menu" aria-expanded="false" aria-label="Abrir menu">☰</button><nav id="nav"><a href="#agenda">Agenda</a><a href="#especiais">Treinos</a><a href="#desafios">Desafios</a><a href="#atletas">Liderança</a><a href="#depoimentos">Depoimentos</a><a href="#parceiros">Parceiros</a><a href="#contato">Contato</a></nav><button id="theme" aria-label="Alternar tema">◐</button></header><main id="inicio"><section class="hero" aria-label="Liderança"><div id="slides"></div><button class="prev" aria-label="Anterior">‹</button><button class="next" aria-label="Próximo">›</button><div id="dots"></div></section><div class="notice">Portal Principal</div><section class="intro"><small>COMUNIDADE • ESPORTE • SUPERAÇÃO</small><h2>Mais que corrida.<br>Uma família em movimento.</h2><p>Da primeira corrida à maratona, cada passo importa.</p></section><section id="agenda"><small>VAMOS CORRER</small><h2>Agenda de treinos</h2><div id="training" class="cards"></div></section><section id="especiais"><small>EXPERIÊNCIAS</small><h2>Treinos especiais</h2><div id="special" class="cards"></div></section><section id="desafios"><small>SUPERE SEUS LIMITES</small><h2>Desafios</h2><div id="challenges" class="cards"></div></section><section id="atletas"><small>GENTE QUE INSPIRA</small><h2>Liderança</h2><div id="filters" class="filters"><button data-cat="Todos" aria-pressed="true">Todos</button><button data-cat="21 km" aria-pressed="false">21 km</button><button data-cat="42 km" aria-pressed="false">42 km</button></div><div id="athletes" class="cards"></div></section><section id="depoimentos"><small>NOSSA COMUNIDADE</small><h2>Depoimentos</h2><div id="quotes" class="cards"></div></section><section id="galeria"><h2>Galeria</h2><div class="cards" id="gallery"></div></section><section id="pace"><<section id="pace">
+
+    <small>FERRAMENTAS DO CORREDOR</small>
+    <h2>Calculadoras ECJ</h2>
+
+    <div class="calculators-grid">
+
+        <!-- CALCULADORA DE PACE -->
+
+        <div class="calculator-card">
+
+            <h3>⏱️ Calculadora de pace</h3>
+
+            <form id="calc">
+
+                <label>
+                    Distância (km)
+                    <input id="km"
+                           type="number"
+                           min="0.01"
+                           step="0.01"
+                           required
+                           value="5">
+                </label>
+
+                <label>
+                    Tempo (minutos)
+                    <input id="minutes"
+                           type="number"
+                           min="0.01"
+                           step="0.01"
+                           required
+                           value="30">
+                </label>
+
+                <button type="submit">
+                    Calcular pace
+                </button>
+
+            </form>
+
+            <output id="result"
+                    aria-live="polite"></output>
+
+        </div>
+
+        <!-- CALCULADORA DE HIDRATAÇÃO -->
+
+        <div class="calculator-card hydration-card">
+
+            <h3>💧 Calculadora de hidratação</h3>
+
+            <form id="hydrationCalc">
+
+                <label>
+                    Peso corporal (kg)
+
+                    <input id="hydrationWeight"
+                           type="number"
+                           min="1"
+                           max="300"
+                           step="0.1"
+                           placeholder="Ex.: 70"
+                           required>
+
+                </label>
+
+                <button type="submit">
+                    Calcular hidratação
+                </button>
+
+            </form>
+
+            <output id="hydrationResult"
+                    aria-live="polite"></output>
+
+            <p class="hydration-note">
+                Estimativa educativa para adultos
+                saudáveis, baseada em 35 ml/kg.
+                As necessidades variam conforme
+                o clima, os treinos e a saúde.
+                Não substitui orientação profissional.
+            </p>
+
+        </div>
+
+    </div><output id="result" aria-live="polite"></output><!-- GUIA DE TREINOS ECJ -->
 
 <div class="training-guide">
 

@@ -143,6 +143,86 @@ window.ECJ = {
             title: 'Berlane',
             image: 'assets/17.png'
         },
+
+        {
+            title: 'Pedro',
+            image: 'assets/18.png'
+        },
+
+         {
+            title: 'Heitor',
+            image: 'assets/19.png'
+        },
+
+         {
+            title: 'Dani',
+            image: 'assets/20.png'
+        },
+
+         {
+            title: 'Isabella',
+            image: 'assets/21.png'
+        },
+
+         {
+            title: 'Beatriz',
+            image: 'assets/22.png'
+        },
+
+         {
+            title: 'Neide',
+            image: 'assets/23.png'
+        },
+
+         {
+            title: 'Vivi & Jr',
+            image: 'assets/24.png'
+        },
+
+        {
+            title: 'Bartira, Tati e Cris',
+            image: 'assets/25.png'
+        },
+
+        {
+            title: 'Edson',
+            image: 'assets/26.png'
+        },
+
+        {
+            title: 'Verônica & Cláudio',
+            image: 'assets/27.png'
+        },
+
+        {
+            title: 'Ana Félix',
+            image: 'assets/28.png'
+        },
+
+        {
+            title: 'Ju',
+            image: 'assets/29.png'
+        },
+
+        {
+            title: 'Leo',
+            image: 'assets/30.png'
+        },
+
+        {
+            title: 'Sheila',
+            image: 'assets/31.png'
+        },
+
+        {
+            title: 'Clenia',
+            image: 'assets/32.png'
+        },
+
+         {
+            title: 'Luciano',
+            image: 'assets/33.png'
+        },
     ],
 
     quotes: [
