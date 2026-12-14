@@ -1495,3 +1495,28 @@ body.gallery-open {
 .spotify-contact .social-arrow {
     color: #1DB954;
 }
+
+/* =========================================
+   KÊNIA IA — POSICIONAMENTO MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    #chatToggle {
+        position: fixed;
+        top: 50%;
+        right: 12px;
+        bottom: auto;
+        left: auto;
+        transform: translateY(-50%);
+        z-index: 9990;
+    }
+
+    #chatToggle img {
+        width: 40px;
+        height: 40px;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+}
