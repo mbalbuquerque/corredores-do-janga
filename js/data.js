@@ -223,6 +223,36 @@ window.ECJ = {
             title: 'Luciano',
             image: 'assets/33.png'
         },
+
+         {
+            title: 'Joana',
+            image: 'assets/34.png'
+        },
+
+         {
+            title: 'Nathália',
+            image: 'assets/35.png'
+        },
+
+         {
+            title: 'Swelen',
+            image: 'assets/36.png'
+        },
+
+        {
+            title: 'Fábio Laurentino',
+            image: 'assets/37.png'
+        },
+
+        {
+            title: 'Jonatan',
+            image: 'assets/38.png'
+        },
+
+        {
+            title: 'Almiran',
+            image: 'assets/39.png'
+        },
     ],
 
     quotes: [
