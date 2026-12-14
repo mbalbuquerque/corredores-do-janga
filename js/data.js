@@ -253,6 +253,26 @@ window.ECJ = {
             title: 'Almiran',
             image: 'assets/39.png'
         },
+
+         {
+            title: 'Ivan',
+            image: 'assets/40.png'
+        },
+
+         {
+            title: 'Leidiane',
+            image: 'assets/41.png'
+        },
+
+        {
+            title: 'Dyhana & Marcelo',
+            image: 'assets/42.png'
+        },
+
+         {
+            title: 'Malu',
+            image: 'assets/43.png'
+        },
     ],
 
     quotes: [
