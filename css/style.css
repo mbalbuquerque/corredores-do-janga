@@ -1497,26 +1497,63 @@ body.gallery-open {
 }
 
 /* =========================================
-   KÊNIA IA — POSICIONAMENTO MOBILE
+   KÊNIA IA — BOTÃO FLUTUANTE COMPACTO
 ========================================= */
 
 @media (max-width: 768px) {
 
     #chatToggle {
-        position: fixed;
-        top: 50%;
-        right: 12px;
-        bottom: auto;
-        left: auto;
-        transform: translateY(-50%);
+        position: fixed !important;
+
+        top: 50% !important;
+        right: 8px !important;
+        bottom: auto !important;
+        left: auto !important;
+
+        transform: translateY(-50%) !important;
+
+        width: auto !important;
+        height: 46px !important;
+        min-height: 0 !important;
+        max-height: 46px !important;
+        min-width: 0 !important;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+
+        padding: 5px 10px 5px 5px !important;
+        box-sizing: border-box;
+
+        border-radius: 50px !important;
+        background: rgba(245, 120, 19, 0.78) !important;
+
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+
         z-index: 9990;
+        transition: background 0.3s ease;
     }
 
     #chatToggle img {
-        width: 40px;
-        height: 40px;
+        width: 34px !important;
+        height: 34px !important;
+        flex-shrink: 0;
         object-fit: cover;
         border-radius: 50%;
+    }
+
+    #chatToggle span {
+        font-size: 12px !important;
+        font-weight: 700;
+        white-space: nowrap;
+        color: #112033;
+    }
+
+    #chatToggle:hover,
+    #chatToggle:active,
+    #chatToggle:focus-visible {
+        background: #F57813 !important;
     }
 
 }
