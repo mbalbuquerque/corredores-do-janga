@@ -448,7 +448,7 @@ if (document.readyState === 'loading') {
 }
 
 /* =========================================
-   CALCULADORA DE HIDRATAÇÃO ECJ
+   CALCULADORA DE HIDRATAÇÃO CJ
 ========================================= */
 
 function initHydrationCalculator() {
